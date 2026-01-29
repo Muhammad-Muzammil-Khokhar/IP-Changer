@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/Muhammad-Muzammil-Khokhar">
-      <img src="https://img.shields.io/badge/MAINTAINED%20BY-Muhammad%20M.%20MUZAMMIL%20KHOKHAR-red?style=for-the-badge&logo=github" alt="Maintained by">
+      <img src="https://img.shields.io/badge/MAINTAINED%20BY-Muhammad%20MUZAMMIL%20KHOKHAR-red?style=for-the-badge&logo=github" alt="Maintained by">
     </a>
     <img src="https://img.shields.io/badge/LANGUAGE-BASH%20SCRIPT-green?style=for-the-badge&logo=gnu-bash" alt="Bash Script">
     <img src="https://img.shields.io/badge/NETWORK-TOR%20ANONYMITY-blueviolet?style=for-the-badge&logo=tor-browser" alt="Tor Anonymity">
